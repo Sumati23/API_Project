@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OMS.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+41cf13448ab43f5c4e02c56766de77f31f364a4c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c437381000c767979a32af6b5b4a681d890dbb02")]
 [assembly: System.Reflection.AssemblyProductAttribute("OMS.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OMS.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
