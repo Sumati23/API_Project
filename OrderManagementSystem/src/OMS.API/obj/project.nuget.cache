@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "WPmjyw4JO4U=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Sumati Ghule\\source\\repos\\API_Project\\OrderManagementSystem\\src\\OMS.API\\OMS.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sumati Ghule\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "C:\\Users\\Sumati Ghule\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
