@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OMS.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c437381000c767979a32af6b5b4a681d890dbb02")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+266e2dda9a080a1fd8f7d0feb12a983a305d0994")]
 [assembly: System.Reflection.AssemblyProductAttribute("OMS.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OMS.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
